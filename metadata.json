@@ -1,0 +1,7 @@
+{
+  "name": "Smart QR Attendance System",
+  "description": "A frontend-only QR-based attendance management system featuring role-based dashboards for teachers and students, QR code generation with expiry, and real-time scanning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
